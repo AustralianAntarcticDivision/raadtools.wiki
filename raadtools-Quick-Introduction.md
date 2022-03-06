@@ -43,7 +43,8 @@ Because we can read layers as a function of date, we can do extraction of values
 d <- aurora[28:36, ] ## a few rows from a  data frame of longitude, latitude, date-time
 head(d)
 
-extract(readice, d)
+d$ice <- extract(readice_daily, d)
+d$sst <- extract(readsst, d)
 
 ```
 
