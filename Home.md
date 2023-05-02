@@ -1,9 +1,5 @@
 Welcome to the raadtools wiki!
 
-# TODO
-
-<https://github.com/AustralianAntarcticDivision/raadtools/wiki/TODO>
-
 # Overview
 
 RAAD tools is a developing system for R users, consisting of a file collection shared by local groups and user tools
