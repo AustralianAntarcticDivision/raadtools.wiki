@@ -5,13 +5,13 @@ Welcome to the raadtools wiki!
 RAAD tools is a developing system for R users, consisting of a file collection shared by local groups and user tools
 to access those files.
 - raadtools is an R package that reads a variety of remote sensing, environmental and model data sets
-- raadsync is an R package that builds the data set collection by synchronizing against online sources
-These currently include the following sites, with over 170K individual files totalling ~3.3 Tb, though the actual data 
+- [bowerbird](https://docs.ropensci.org/bowerbird/) is an R package that builds the data set collection by synchronizing against online sources
+These currently include the following sites, with over 1M individual files totalling ~13 Tb, though the actual data 
 sets downloaded depend on specific configuration locally.
 
-[see json file default]
+The [blueant](https://github.com/AustralianAntarcticDivision/blueant) package hosts the actual configuration for most of the files we maintain, the main ones are listed in its [data summary list](https://github.com/AustralianAntarcticDivision/blueant#data-source-summary). 
 
-The package raadsync can be used to configure a subset of these collections, or a subset within an individual source 
+The package bowerbird can be used to configure a subset of these collections, or a subset within an individual source 
 (e.g. only some date range), or to add new sources for synchronization.
 We maintain a collection of files on RDSI storage in Hobart, with the help of TPAC - and at the Antarctic Division we
 rsync with the TPAC/RDSI collection to provide a local copy for Kingston staff (required by security limitations at
